@@ -1,0 +1,17 @@
+{
+  "name": "casefile",
+  "version": "1.0.0",
+  "description": "Plaintiff personal injury case management system and client CRM",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "seed": "node --disable-warning=ExperimentalWarning server/seed.js",
+    "reset": "node --disable-warning=ExperimentalWarning server/seed.js --force"
+  },
+  "dependencies": {}
+}
